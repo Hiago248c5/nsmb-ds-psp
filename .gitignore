@@ -1,0 +1,8 @@
+# nothing that comes from the game: ROM, save, generated C, finished programs
+*.nds
+*.sav
+*.PBP
+/build/
+/out/
+/toolchain/
+__pycache__/
